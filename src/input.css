@@ -5,6 +5,7 @@
   --font-poppins: "Poppins", sans-serif;
   --color-black-1e: #1e1e1e;
   --color-orange-e5: #e58411;
+  --color-orange-f6: #F6973F;
   --color-white-f7: #f7f7f7;
   --color-white-e: #eeeeee;
   --color-gray-8: #8d8d8d;
@@ -12,7 +13,9 @@
   --color-white-fa: #fafafa;
   --text-80: 80px;
   --text-42: 42px;
-  --w-909px: 909px;
+  --text-15: 15px;
+  --text-17: 17px;
+  --text-68: 68px;
   --text-80--line-height: 88px;
   --radius-20: 20px;
 }
