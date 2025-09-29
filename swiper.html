@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hamburger Tailwind V4</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<!-- Hamburger -->
+<!-- Navbar -->
+<nav class="bg-gray-800 text-white p-4 flex justify-between items-center">
+  <!-- Logo -->
+  <div class="text-xl font-bold">Logo</div>
+
+  <!-- Menu for large screens -->
+  <ul class="hidden md:flex space-x-6">
+    <li><a href="#" class="hover:text-orange-500">Home</a></li>
+    <li><a href="#" class="hover:text-orange-500">Shop</a></li>
+    <li><a href="#" class="hover:text-orange-500">About</a></li>
+    <li><a href="#" class="hover:text-orange-500">Contact</a></li>
+  </ul>
+
+  <!-- Hamburger button -->
+  <div id="hamburger" class="md:hidden flex flex-col justify-between w-6 h-5 cursor-pointer">
+    <span class="block h-0.5 bg-white rounded transition-all duration-300"></span>
+    <span class="block h-0.5 bg-white rounded transition-all duration-300"></span>
+    <span class="block h-0.5 bg-white rounded transition-all duration-300"></span>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<ul id="mobileMenu" class="hidden md:hidden flex-col space-y-4 bg-gray-800 p-4 text-white">
+  <li><a href="#" class="block hover:text-orange-500">Home</a></li>
+  <li><a href="#" class="block hover:text-orange-500">Shop</a></li>
+  <li><a href="#" class="block hover:text-orange-500">About</a></li>
+  <li><a href="#" class="block hover:text-orange-500">Contact</a></li>
+</ul>
+
+<script>
+  const menu = document.getElementById("mobileMenu");
+  const btn = document.getElementById("hamburger");
+  btn.onclick = () => {
+    menu.classList.toggle("hidden");
+    btn.children[0].classList.toggle("rotate-45");
+    btn.children[0].classList.toggle("translate-y-1.5");
+    btn.children[1].classList.toggle("opacity-0");
+    btn.children[2].classList.toggle("-rotate-45");
+    btn.children[2].classList.toggle("-translate-y-1.5");
+  };
+</script>
+
+</body>
+</html>

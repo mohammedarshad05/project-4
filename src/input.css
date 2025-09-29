@@ -1,8 +1,11 @@
 @import "tailwindcss";
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap");
+
 
 @theme {
   --font-poppins: "Poppins", sans-serif;
+  --font-inter: "Inter", sans-serif;
   --color-black-1e: #1e1e1e;
   --color-orange-e5: #e58411;
   --color-orange-f6: #F6973F;
@@ -15,7 +18,10 @@
   --text-42: 42px;
   --text-15: 15px;
   --text-17: 17px;
+  --text-64: 64px;
   --text-68: 68px;
+  --text-88: 88px;
+  --text-72: 72px;
   --text-80--line-height: 88px;
   --radius-20: 20px;
 }
